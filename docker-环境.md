@@ -11,7 +11,7 @@ GitHub：https://github.com/qianxunclub/ticket
 
 ## 修改配置文件
 
-启动容器前，需要修改对应的配置文件：[配置文件](../wiki/配置文件)
+启动容器前，需要修改对应的配置文件：[配置文件](https://github.com/qianxunclub/ticket/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
 ## 运行 docker 容器
 登录 docker：  
