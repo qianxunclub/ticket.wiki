@@ -1,0 +1,30 @@
+# 基础环境
+- docker
+- docker-compose
+
+# 使用帮助
+## 下载最新代码
+```
+马云 Gitee：https://gitee.com/qianxunclub/ticket
+GitHub：https://github.com/qianxunclub/ticket
+```
+
+## 修改配置文件
+
+
+## 运行 docker 容器
+```
+cd ticket/docker
+
+docker-compose up
+或者
+
+docker-compose up -d
+```
+
+## 查看日志
+```
+cd ticket/docker
+
+docker-compose logs -f ticket
+```
