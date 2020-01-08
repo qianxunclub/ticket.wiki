@@ -14,6 +14,7 @@ GitHub：https://github.com/qianxunclub/ticket
 启动容器前，需要修改对应的配置文件：[配置文件](https://github.com/qianxunclub/ticket/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
 ## 运行 docker 容器
+注册账号：https://hub.docker.com/  
 登录 docker：  
 ```
 docker login
@@ -36,3 +37,6 @@ cd ticket/docker
 
 docker-compose logs -f ticket
 ```
+# 远程 debug 调试
+容器启动成功后，使用 idea 远程调试功能：
+![](https://raw.githubusercontent.com/qianxunclub/storage.io/master/blog/%E5%9B%BE%E7%89%87.png)
